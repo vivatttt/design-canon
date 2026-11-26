@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "title": "Канон слайдов — рабочие компоненты",
+  "catalog": "library.html",
+  "runtime": "assets/library/core.js",
+  "tokens": "assets/theme/tokens.css",
+  "usage": "10-component-library.md",
+  "sources": "11-source-register.md",
+  "fontsBundled": false,
+  "networkRequired": false,
+  "families": [
+    {
+      "id": "testimonials",
+      "script": "assets/library/testimonials.js",
+      "style": "assets/library/testimonials.css",
+      "preview": "components/SlideTestimonials/preview.html",
+      "documentation": "components/SlideTestimonials/README.md",
+      "source": "testimonials-component-1.0.2",
+      "variants": [
+        "slide",
+        "wall",
+        "quote"
+      ],
+      "change": "replaces A05",
+      "componentName": "SlideTestimonials",
+      "readiness": "working",
+      "mountComponent": "testimonials",
+      "useFor": [
+        "Одна или две согласованные цитаты",
+        "Доказательства после кейса"
+      ],
+      "avoidFor": [
+        "Непроверенные отзывы или рейтинги",
+        "Длинная лента отзывов на обычном слайде"
+      ],
+      "archetypes": [
+        "A05"
+      ],
+      "examples": [
+        "examples/testimonials.json"
+      ],
+      "dataPolicy": "Examples and defaults are demonstration data; replace before factual use."
+    },
+    {
+      "id": "studio",
+      "script": "assets/library/studio.js",
+      "style": "assets/library/studio.css",
+      "preview": "components/StudioCards/preview.html",
+      "documentation": "components/StudioCards/README.md",
+      "source": "studio-kit-1.0.2",
+      "variants": [
+        "progress",
+        "device-list",
+        "performance",
+        "gauge",
+        "usage",
+        "capacity",
+        "analytics",
+        "quality",
+        "pagination",
+        "followers",
+        "online"
+      ],
+      "change": "added",
+      "componentName": "StudioCards",
+      "readiness": "working",
+      "mountComponent": "studio",
+      "useFor": [
+        "Карточка показателя",
+        "График динамики",
+        "Тайлы данных в bento"
+      ],
+      "avoidFor": [
+        "Весь dashboard на одном слайде",
+        "Отрицательные значения в текущих графиках"
+      ],
+      "archetypes": [
+        "A04",
+        "A11"
+      ],
+      "examples": [],
+      "dataPolicy": "Examples and defaults are demonstration data; replace before factual use."
+    },
+    {
+      "id": "big-number",
+      "script": "assets/library/studio.js",
+      "style": "assets/library/studio.css",
+      "preview": "components/SlideBigNumber/preview.html",
+      "documentation": "components/SlideBigNumber/README.md",
+      "source": "studio-kit-1.0.2",
+      "variants": [
+        "metric"
+      ],
+      "change": "replaces A17",
+      "componentName": "SlideBigNumber",
+      "readiness": "working",
+      "mountComponent": "big-number",
+      "useFor": [
+        "Один главный результат с единицей и источником"
+      ],
+      "avoidFor": [
+        "Ряд равноправных KPI"
+      ],
+      "archetypes": [
+        "A17"
+      ],
+      "examples": [
+        "examples/metric.json"
+      ],
+      "dataPolicy": "Examples and defaults are demonstration data; replace before factual use."
+    },
+    {
+      "id": "focus",
+      "script": "assets/library/focus.js",
+      "style": "assets/library/focus.css",
+      "preview": "components/FocusScreens/preview.html",
+      "documentation": "components/FocusScreens/README.md",
+      "source": "focus-app-1.0.2",
+      "variants": [
+        "splash",
+        "registration",
+        "dashboard",
+        "feature",
+        "settings"
+      ],
+      "change": "added",
+      "componentName": "FocusScreens",
+      "readiness": "working",
+      "mountComponent": "focus",
+      "useFor": [
+        "Содержимое экрана в существующем мокапе",
+        "Демонстрация интерфейса"
+      ],
+      "avoidFor": [
+        "Настоящая авторизация или backend",
+        "Замена корпуса устройства"
+      ],
+      "archetypes": [
+        "A03",
+        "A07",
+        "A08",
+        "A13"
+      ],
+      "examples": [
+        "examples/focus-in-device.html",
+        "examples/focus-screen.json"
+      ],
+      "dataPolicy": "Examples and defaults are demonstration data; replace before factual use."
+    },
+    {
+      "id": "glass",
+      "script": "assets/library/glass.js",
+      "style": "assets/library/glass.css",
+      "preview": "components/GlassElements/preview.html",
+      "documentation": "components/GlassElements/README.md",
+      "source": "liquid-glass-1.0.2",
+      "variants": [
+        "collection",
+        "calendar",
+        "composer",
+        "segmented",
+        "toggle",
+        "button"
+      ],
+      "change": "added",
+      "componentName": "GlassElements",
+      "readiness": "working",
+      "mountComponent": "glass",
+      "useFor": [
+        "Один полупрозрачный элемент интерфейса",
+        "Стеклянный материал над спокойной сценой"
+      ],
+      "avoidFor": [
+        "Все поверхности на одном слайде",
+        "Точное воспроизведение native Figma refraction"
+      ],
+      "archetypes": [],
+      "examples": [],
+      "dataPolicy": "Examples and defaults are demonstration data; replace before factual use."
+    },
+    {
+      "id": "terrain",
+      "script": "assets/library/terrain.js",
+      "style": "assets/library/terrain.css",
+      "preview": "components/TerrainScene/preview.html",
+      "documentation": "components/TerrainScene/README.md",
+      "source": "moss-terrain-colorways-1.0.1",
+      "variants": [
+        "forest",
+        "teal",
+        "olive",
+        "charcoal"
+      ],
+      "change": "added",
+      "componentName": "TerrainScene",
+      "readiness": "working",
+      "mountComponent": "terrain",
+      "useFor": [
+        "Короткий тезис на выразительном фоне",
+        "Фоновая сцена для устройства"
+      ],
+      "avoidFor": [
+        "Точная перекраска растра CSS-токенами",
+        "Использование декоративных точек как данных"
+      ],
+      "archetypes": [
+        "A01",
+        "A06"
+      ],
+      "examples": [],
+      "dataPolicy": "Examples and defaults are demonstration data; replace before factual use."
+    }
+  ],
+  "quickstart": "QUICKSTART.md",
+  "agentInstructions": "AGENTS.md",
+  "apiNotes": {
+    "mountComponent": "Use family.id as mount({component:...}); componentName is the display/folder name.",
+    "themeInheritance": "Omit theme to inherit CSS roles; theme/setTheme create inline overrides on the component.",
+    "dataDefaults": "data is merged with defaults; replaceData replaces overrides, not defaults. Supply all factual fields and use null/empty strings to hide optional fields as documented.",
+    "output": "JSON is configuration. PNG uses scripts/render-component.cjs. No native PPTX export."
+  }
+}

@@ -1,0 +1,50 @@
+<!-- @dsCard height=288 -->
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;padding:0}
+  body{background:#F3F3F1;color:#1B1B19;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .cover{position:relative;width:960px;height:288px;overflow:hidden}
+  .name{position:absolute;left:40px;bottom:60px;margin:0;font-size:88px;font-weight:700;letter-spacing:-.035em;line-height:.92;max-width:440px}
+  .tag{position:absolute;left:42px;bottom:30px;white-space:nowrap;margin:0;font-size:13px;line-height:1.3;max-width:440px;color:#7A7A76}
+  svg{position:absolute;left:0;top:0}
+  .ink{fill:#1B1B19}.mid{fill:#8A8A86}.soft{fill:#D9D9D4}.line{stroke:#1B1B19;stroke-width:1;fill:none}
+  .cut{fill:none;stroke:#F3F3F1;stroke-width:1}
+  @media (prefers-color-scheme:dark){
+    html:not([data-theme="light"]) body{background:#141413;color:#F1F1EE}
+    html:not([data-theme="light"]) .tag{color:#8E8E8A}
+    html:not([data-theme="light"]) .ink{fill:#F1F1EE}
+    html:not([data-theme="light"]) .soft{fill:#3A3A37}
+    html:not([data-theme="light"]) .line{stroke:#F1F1EE}
+    html:not([data-theme="light"]) .cut{stroke:#141413}
+  }
+  html[data-theme="dark"] body{background:#141413;color:#F1F1EE}
+  html[data-theme="dark"] .tag{color:#8E8E8A}
+  html[data-theme="dark"] .ink{fill:#F1F1EE}
+  html[data-theme="dark"] .soft{fill:#3A3A37}
+  html[data-theme="dark"] .line{stroke:#F1F1EE}
+  html[data-theme="dark"] .cut{stroke:#141413}
+</style></head>
+<body><div class="cover">
+<!--
+  Вывод обложки (токены системы ещё не заданы: цвета — нейтральные заглушки, обложка перегенерируется, когда появятся токены):
+  блоки: чернила × 300×148 (широкая пластина, герой), приглушённый × 128×148 (вертикальная пластина), мягкая поверхность × 2 (184×72, 128×72) — bento неравных тайлов, как архетипы A11/A16; радиус единый 16.
+  расположение: сетка с одним крупным тайлом и сателлитами справа от x = 480, пластина уходит за правый край.
+  узор: три тонкие линии-связки (роль «линия»), пересекающие тайлы, — потому что система держится на тонких связях текста и иллюстрации (A14, A12); кольцо хаба как мотив A14.
+  шаги и радиусы: шаг 16, радиус 16; линии 1 px.
+-->
+<svg width="960" height="288" viewBox="0 0 960 288" aria-hidden="true">
+  <rect class="ink"  x="496" y="40"  width="300" height="148" rx="16"/>
+  <rect class="mid"  x="812" y="40"  width="188" height="148" rx="16"/>
+  <rect class="soft" x="496" y="204" width="184" height="72"  rx="16"/>
+  <rect class="soft" x="696" y="204" width="100" height="72"  rx="16"/>
+  <rect class="ink"  x="812" y="204" width="188" height="72"  rx="16"/>
+  <circle class="cut" cx="646" cy="114" r="44"/>
+  <circle class="cut" cx="646" cy="114" r="26"/>
+  <line class="cut" x1="496" y1="114" x2="602" y2="114"/>
+  <line class="cut" x1="690" y1="114" x2="796" y2="114"/>
+  <line class="line" x1="812" y1="114" x2="960" y2="114"/>
+  <line class="line" x1="588" y1="204" x2="588" y2="276"/>
+</svg>
+<h1 class="name">Канон<br>слайдов</h1>
+<p class="tag">Принципы компоновки, наполнения и иллюстраций</p>
+</div></body></html>

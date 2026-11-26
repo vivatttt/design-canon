@@ -1,0 +1,7 @@
+{
+  "component": "focus",
+  "variant": "dashboard",
+  "mode": "component",
+  "theme": "forest",
+  "data": { "name": "Алекс", "pending": 3 }
+}

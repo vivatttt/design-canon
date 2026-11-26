@@ -1,0 +1,39 @@
+{
+  "title": "Moss Terrain Colorways",
+  "version": "1.0.1",
+  "author": "HorizonX",
+  "files": {
+    "g01-soft-dunes-forest.png": {
+      "source": "moss-terrain-colorways-1.0.1",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "c68b0966fad3bea0633c4d803b7f5ab66b6fa1bdcb3ad48ee098bbb35ef7ac42",
+      "bytes": 1605353,
+      "web": "g01-soft-dunes-forest.webp"
+    },
+    "g03-bowl-valley-olive.png": {
+      "source": "moss-terrain-colorways-1.0.1",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "56d87d0208bf6fc99a39d260ee44dd366867b7414c57f4a8ca665360cc37eb52",
+      "bytes": 1970625,
+      "web": "g03-bowl-valley-olive.webp"
+    },
+    "g02-alpine-ridges-teal.png": {
+      "source": "moss-terrain-colorways-1.0.1",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "81ebab9166e94f761795ee8d934461919b8e79c3134613dfad0ae5a498a60adb",
+      "bytes": 3376107,
+      "web": "g02-alpine-ridges-teal.webp"
+    },
+    "g04-mesa-cliff-charcoal.png": {
+      "source": "moss-terrain-colorways-1.0.1",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "d35b3a775cd0a6b743eb31ba387d10d976714dc38a362ccf688f3ca3a07e1eee",
+      "bytes": 2843786,
+      "web": "g04-mesa-cliff-charcoal.webp"
+    }
+  }
+}

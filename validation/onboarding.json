@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "errors": [],
+  "checks": [
+    {
+      "width": 1280,
+      "variant": "dashboard",
+      "scroll": 1280,
+      "frame": 1406,
+      "screenFits": true,
+      "canvasOverflow": false
+    },
+    {
+      "width": 1280,
+      "variant": "feature",
+      "scroll": 1280,
+      "frame": 1406,
+      "screenFits": true,
+      "canvasOverflow": false
+    },
+    {
+      "width": 1280,
+      "variant": "settings",
+      "scroll": 1280,
+      "frame": 1406,
+      "screenFits": true,
+      "canvasOverflow": false
+    },
+    {
+      "width": 1280,
+      "variant": "registration",
+      "scroll": 1280,
+      "frame": 1406,
+      "screenFits": true,
+      "canvasOverflow": false
+    },
+    {
+      "width": 1280,
+      "variant": "splash",
+      "scroll": 1280,
+      "frame": 1406,
+      "screenFits": true,
+      "canvasOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "dashboard",
+      "scroll": 390,
+      "frame": 1406,
+      "screenFits": true,
+      "canvasOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "feature",
+      "scroll": 390,
+      "frame": 1406,
+      "screenFits": true,
+      "canvasOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "settings",
+      "scroll": 390,
+      "frame": 1406,
+      "screenFits": true,
+      "canvasOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "registration",
+      "scroll": 390,
+      "frame": 1406,
+      "screenFits": true,
+      "canvasOverflow": false
+    },
+    {
+      "width": 390,
+      "variant": "splash",
+      "scroll": 390,
+      "frame": 1406,
+      "screenFits": true,
+      "canvasOverflow": false
+    }
+  ],
+  "manifest": true,
+  "russianLabels": true
+}

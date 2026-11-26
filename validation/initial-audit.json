@@ -1,0 +1,84 @@
+{
+  "families": [
+    {
+      "id": "testimonials",
+      "variants": [
+        "slide",
+        "wall",
+        "quote"
+      ]
+    },
+    {
+      "id": "studio",
+      "variants": [
+        "progress",
+        "device-list",
+        "performance",
+        "gauge",
+        "usage",
+        "capacity",
+        "analytics",
+        "quality",
+        "pagination",
+        "followers",
+        "online"
+      ]
+    },
+    {
+      "id": "big-number",
+      "variants": [
+        "metric"
+      ]
+    },
+    {
+      "id": "focus",
+      "variants": [
+        "splash",
+        "registration",
+        "dashboard",
+        "feature",
+        "settings"
+      ]
+    },
+    {
+      "id": "glass",
+      "variants": [
+        "collection",
+        "calendar",
+        "composer",
+        "segmented",
+        "toggle",
+        "button"
+      ]
+    },
+    {
+      "id": "terrain",
+      "variants": [
+        "forest",
+        "teal",
+        "olive",
+        "charcoal"
+      ]
+    }
+  ],
+  "checked": 120,
+  "themeFontChecks": 72,
+  "errors": [],
+  "failedRequests": [],
+  "issues": [],
+  "editor": {
+    "dataApplied": true,
+    "syntaxError": "Expected property name or '}' in JSON at position 1 (line 1 column 2)",
+    "syntaxPreservedPreview": true,
+    "shapeError": "Cannot read properties of null (reading 'quote')",
+    "shapePreservedPreview": false,
+    "beforeSwitch": "true",
+    "afterSwitch": "false",
+    "editorNotifications": true,
+    "codeNotifications": false,
+    "focusFeedback": "",
+    "downloadNotifications": false,
+    "nameAfterVariant": "Алекс",
+    "nameAfterFamily": "Алекс"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "localPrivateSources": true,
+  "packages": [
+    {
+      "package": "focus-app-1.0.2",
+      "archiveSha256": "b40708b62720cf30e11580514ba1f77638e56db3e7074b3462d11738eee86081",
+      "files": [
+        {
+          "originalName": "README.md",
+          "storedName": "README.md",
+          "sha256": "451446b0c8b84dfa7314c68ce2a3fcbb9d4b062eafe794b7cfdfbbd1abf90c60"
+        },
+        {
+          "originalName": "AGENTS.md",
+          "storedName": "vendor-agent-notes.md",
+          "sha256": "8a0a708ce14f7ac0c9d29499a343fdd6f1181c6230a1abf59691c77d4aa7756f"
+        },
+        {
+          "originalName": "Focus App.fig",
+          "storedName": "Focus App.fig",
+          "sha256": "0f36a46a548d27eb46fae24975d50e7864ed52042962ddda776cb779da993860"
+        },
+        {
+          "originalName": "CLAUDE.md",
+          "storedName": "vendor-claude-notes.md",
+          "sha256": "3e8256e4e089333aa891836ce686d6ec54d204c67929e465be7beb3818e5cfef"
+        }
+      ]
+    },
+    {
+      "package": "liquid-glass-1.0.2",
+      "archiveSha256": "06f39e55b40009e43823d80a2d7f669d5be45859af8d7f7540a47f632c15272f",
+      "files": [
+        {
+          "originalName": "Liquid Glass.fig",
+          "storedName": "Liquid Glass.fig",
+          "sha256": "56588d47940164fce39369f346a223184a404018eeb7c34cfc4b0a748a576eff"
+        },
+        {
+          "originalName": "README.md",
+          "storedName": "README.md",
+          "sha256": "2fcdf18b60a99da431639d212cee2d0ebf3b08e2c248bf29a686162dd9636e16"
+        },
+        {
+          "originalName": "AGENTS.md",
+          "storedName": "vendor-agent-notes.md",
+          "sha256": "d1c32e928b76521adf6472a1f0b7fd79564894311c26188493a3027a1464e1a6"
+        },
+        {
+          "originalName": "CLAUDE.md",
+          "storedName": "vendor-claude-notes.md",
+          "sha256": "3e8256e4e089333aa891836ce686d6ec54d204c67929e465be7beb3818e5cfef"
+        }
+      ]
+    },
+    {
+      "package": "moss-terrain-colorways-1.0.1",
+      "archiveSha256": "69587a4b6073bda3272a6c96f8ac79af17c764de4447251df83cd7d64ea97ff7",
+      "files": [
+        {
+          "originalName": "g01-soft-dunes-forest.png",
+          "storedName": "g01-soft-dunes-forest.png",
+          "sha256": "c68b0966fad3bea0633c4d803b7f5ab66b6fa1bdcb3ad48ee098bbb35ef7ac42"
+        },
+        {
+          "originalName": "g03-bowl-valley-olive.png",
+          "storedName": "g03-bowl-valley-olive.png",
+          "sha256": "56d87d0208bf6fc99a39d260ee44dd366867b7414c57f4a8ca665360cc37eb52"
+        },
+        {
+          "originalName": "g02-alpine-ridges-teal.png",
+          "storedName": "g02-alpine-ridges-teal.png",
+          "sha256": "81ebab9166e94f761795ee8d934461919b8e79c3134613dfad0ae5a498a60adb"
+        },
+        {
+          "originalName": "README.md",
+          "storedName": "README.md",
+          "sha256": "577b2a2ade20f4b61d669e171f161828c4785fca1ee4e83179bc862083820472"
+        },
+        {
+          "originalName": "g04-mesa-cliff-charcoal.png",
+          "storedName": "g04-mesa-cliff-charcoal.png",
+          "sha256": "d35b3a775cd0a6b743eb31ba387d10d976714dc38a362ccf688f3ca3a07e1eee"
+        }
+      ]
+    },
+    {
+      "package": "studio-kit-1.0.2",
+      "archiveSha256": "d6c6eac4820fdb1c4c8c6fa3fce9cd034c0300ef3464ecb2d477264c461ae615",
+      "files": [
+        {
+          "originalName": "Studio Kit.fig",
+          "storedName": "Studio Kit.fig",
+          "sha256": "9ca0d3c5c8db99094d16d011fbb4e68d2bc9241497bef565f61c2785322bf14a"
+        },
+        {
+          "originalName": "README.md",
+          "storedName": "README.md",
+          "sha256": "1608ca269ec39d65d8655ebd645856fba443b1aaf840aaf3e4ad644c5bec6b00"
+        },
+        {
+          "originalName": "AGENTS.md",
+          "storedName": "vendor-agent-notes.md",
+          "sha256": "bb291b02621396990ec7f48ef972c47df8131942f3cf53c914df6ad8aef427c3"
+        },
+        {
+          "originalName": "CLAUDE.md",
+          "storedName": "vendor-claude-notes.md",
+          "sha256": "3e8256e4e089333aa891836ce686d6ec54d204c67929e465be7beb3818e5cfef"
+        }
+      ]
+    },
+    {
+      "package": "testimonials-component-1.0.2",
+      "archiveSha256": "3b89dae548d7670d5a96bb7684a7a6e3eaa5a86d2c3ba5c5ac7fdbe6a76b055d",
+      "files": [
+        {
+          "originalName": "README.md",
+          "storedName": "README.md",
+          "sha256": "f6f912647175e02941391a4d77fd1aae7de5df132b5d6953ab74b7300f2176a2"
+        },
+        {
+          "originalName": "Testimonials Component.fig",
+          "storedName": "Testimonials Component.fig",
+          "sha256": "8f6e290a4d842f60c8b96a7ab514519e7f99cadeaf5d5370e156fd2254631a37"
+        },
+        {
+          "originalName": "AGENTS.md",
+          "storedName": "vendor-agent-notes.md",
+          "sha256": "260b139de21401607febf55376b52ca4202e0f968dd98a2ab7c1e1f19ff4bb24"
+        },
+        {
+          "originalName": "CLAUDE.md",
+          "storedName": "vendor-claude-notes.md",
+          "sha256": "3e8256e4e089333aa891836ce686d6ec54d204c67929e465be7beb3818e5cfef"
+        }
+      ]
+    }
+  ]
+}

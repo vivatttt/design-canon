@@ -1,0 +1,12 @@
+.deck-root { container-type: inline-size; width: 100%; min-width: 0; color: var(--deck-ink); font-family: var(--deck-font); -webkit-font-smoothing: antialiased; isolation: isolate; }
+.deck-root, .deck-root * { box-sizing: border-box; }
+.deck-root :where(h1,h2,h3,p,figure,blockquote,ul,ol) { margin: 0; }
+.deck-root :where(button,input,select,textarea) { font: inherit; }
+.deck-root :where(button,a,input,select,textarea):focus-visible { outline: 3px solid var(--deck-accent); outline-offset: 4px; }
+.deck-root :where(button,a) { -webkit-tap-highlight-color: transparent; }
+.deck-root :where(img,svg) { max-width: 100%; }
+.deck-root :where(h1,h2,h3) { font-family: var(--deck-display-font); font-weight: 500; }
+.deck-root .deck-sr-only { position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0; }
+.deck-root .deck-empty { padding: 3rem; text-align: center; color: var(--deck-muted); background: var(--deck-scene); }
+@media(prefers-reduced-motion:reduce) { .deck-root *, .deck-root *::before, .deck-root *::after { animation: none !important; transition: none !important; scroll-behavior:auto !important; } }
+@media print { .deck-root { break-inside: avoid; print-color-adjust:exact; -webkit-print-color-adjust:exact; } }

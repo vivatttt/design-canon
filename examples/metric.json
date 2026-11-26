@@ -1,0 +1,15 @@
+{
+  "component": "big-number",
+  "variant": "metric",
+  "mode": "slide",
+  "theme": "forest",
+  "data": {
+    "title": "Задачи доходят до результата",
+    "value": "45",
+    "unit": "%",
+    "description": "Доля завершённых задач за квартал.",
+    "delta": "+3,17 п. п.",
+    "footnote": "Завершено командой",
+    "source": "Демонстрационные данные — замените утверждёнными"
+  }
+}

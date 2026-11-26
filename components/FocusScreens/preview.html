@@ -1,0 +1,17 @@
+<!-- @dsCard group="Продуктовые компоненты" height=580 width=960 subtitle="Focus · пять редактируемых экранов" -->
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Focus Screens</title>
+<link rel="stylesheet" href="../../assets/theme/tokens.css"><link rel="stylesheet" href="../../assets/library/core.css"><link rel="stylesheet" href="../../assets/library/focus.css">
+<style>body{margin:0;padding:20px;font:14px system-ui;background:#f3f3f1;color:#1b1b19}main{max-width:960px;margin:auto}.controls{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}label{display:grid;gap:5px}select{font:inherit;padding:8px;border:1px solid #b8b8b5;border-radius:8px;background:#fff;color:#1b1b19}#stage.component{max-width:402px;margin:auto}#status{font-size:12px;margin-top:12px;min-height:18px;color:#5d5f58}</style></head><body><main>
+<div class="controls"><label>Экран<select id="variant"><option value="splash">Заставка</option><option value="registration">Начало работы</option><option value="dashboard" selected>Главная</option><option value="feature">Результаты</option><option value="settings">Настройки</option></select></label><label>Показ<select id="mode"><option value="slide">Слайд</option><option value="component">Чистый экран</option></select></label><label>Тема<select id="theme"><option value="forest">Лесная</option><option value="neutral">Нейтральная</option><option value="dark">Тёмная</option><option value="violet">Фиолетовая</option></select></label></div>
+<div id="stage"></div><p id="status" aria-live="polite"></p>
+</main><script src="../../assets/library/core.js"></script><script src="../../assets/library/focus.js"></script><script>
+const query=new URLSearchParams(location.search),stage=document.getElementById('stage');
+const variant=document.getElementById('variant'),mode=document.getElementById('mode'),theme=document.getElementById('theme');
+for(const [control,key] of [[variant,'variant'],[mode,'mode'],[theme,'theme']]){const value=query.get(key);if(value&&[...control.options].some(o=>o.value===value))control.value=value;}
+stage.className=mode.value;
+const demo=DeckCanon.mount(stage,{component:'focus',variant:variant.value,mode:mode.value,theme:theme.value});
+variant.addEventListener('change',()=>demo.update({variant:variant.value}));mode.addEventListener('change',()=>{stage.className=mode.value;demo.update({mode:mode.value});});theme.addEventListener('change',()=>demo.setTheme(theme.value));
+stage.addEventListener('deck:focus-action',event=>{document.getElementById('status').textContent='Демо-событие: '+event.detail.action+' · без отправки данных';if(event.detail.action==='navigate'){const target=event.detail.target==='profile'?'settings':event.detail.target;variant.value=target;demo.update({variant:target});}});
+window.focusDemo=demo;
+</script></body></html>

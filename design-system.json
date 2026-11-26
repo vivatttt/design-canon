@@ -1,0 +1,561 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "Devices": {
+      "files": {
+        "ipad-pro-11/landscape-silver.png": {
+          "blob": "2dd42a0c057f5e9825d4c3ec03abb045",
+          "name": "ipad-pro-11/landscape-silver.png",
+          "size": 218480,
+          "type": "image/png"
+        },
+        "ipad-pro-11/landscape-silver.svg": {
+          "blob": "c5fffc55a02ffdd0ba804e8b0dd4cd9c",
+          "name": "ipad-pro-11/landscape-silver.svg",
+          "size": 50345,
+          "type": "image/svg+xml"
+        },
+        "ipad-pro-11/landscape-space-black.png": {
+          "blob": "bfe78a0af2c875d0470ec89468290eac",
+          "name": "ipad-pro-11/landscape-space-black.png",
+          "size": 231155,
+          "type": "image/png"
+        },
+        "ipad-pro-11/landscape-space-black.svg": {
+          "blob": "3e761250d39e299c78f51c4257f88bdd",
+          "name": "ipad-pro-11/landscape-space-black.svg",
+          "size": 50542,
+          "type": "image/svg+xml"
+        },
+        "ipad-pro-11/portrait-silver.png": {
+          "blob": "2c5c4d81eea1ed8d6cf102b1daf9b299",
+          "name": "ipad-pro-11/portrait-silver.png",
+          "size": 231567,
+          "type": "image/png"
+        },
+        "ipad-pro-11/portrait-silver.svg": {
+          "blob": "db4c518408fa39972a0bcb1b68695f75",
+          "name": "ipad-pro-11/portrait-silver.svg",
+          "size": 51715,
+          "type": "image/svg+xml"
+        },
+        "ipad-pro-11/portrait-space-black.png": {
+          "blob": "65be9d801e61a2b850655a649361a2d4",
+          "name": "ipad-pro-11/portrait-space-black.png",
+          "size": 247504,
+          "type": "image/png"
+        },
+        "ipad-pro-11/portrait-space-black.svg": {
+          "blob": "5cc4aa565da9dc79f59878a22033fd09",
+          "name": "ipad-pro-11/portrait-space-black.svg",
+          "size": 51921,
+          "type": "image/svg+xml"
+        },
+        "ipad-pro-13/landscape-silver.png": {
+          "blob": "c3262ad5227183ac72dd05133827e7aa",
+          "name": "ipad-pro-13/landscape-silver.png",
+          "size": 274800,
+          "type": "image/png"
+        },
+        "ipad-pro-13/landscape-silver.svg": {
+          "blob": "2c35a289fa24794484f45213646038f8",
+          "name": "ipad-pro-13/landscape-silver.svg",
+          "size": 40546,
+          "type": "image/svg+xml"
+        },
+        "ipad-pro-13/landscape-space-black.png": {
+          "blob": "560e161cafec080833c2dd2d896082e1",
+          "name": "ipad-pro-13/landscape-space-black.png",
+          "size": 297500,
+          "type": "image/png"
+        },
+        "ipad-pro-13/landscape-space-black.svg": {
+          "blob": "53a37919193df454476606b7b3d7d0f9",
+          "name": "ipad-pro-13/landscape-space-black.svg",
+          "size": 39767,
+          "type": "image/svg+xml"
+        },
+        "ipad-pro-13/portrait-silver.png": {
+          "blob": "d6f05f2895bacb90740ce851cf02fee4",
+          "name": "ipad-pro-13/portrait-silver.png",
+          "size": 285500,
+          "type": "image/png"
+        },
+        "ipad-pro-13/portrait-silver.svg": {
+          "blob": "50f92cd2d6235a0be3abde05068b41ac",
+          "name": "ipad-pro-13/portrait-silver.svg",
+          "size": 40552,
+          "type": "image/svg+xml"
+        },
+        "ipad-pro-13/portrait-space-black.png": {
+          "blob": "a75d1182dc0252397cae52278a09c125",
+          "name": "ipad-pro-13/portrait-space-black.png",
+          "size": 312010,
+          "type": "image/png"
+        },
+        "ipad-pro-13/portrait-space-black.svg": {
+          "blob": "9deb42153cfddf9dd97ecbc7962ca177",
+          "name": "ipad-pro-13/portrait-space-black.svg",
+          "size": 39773,
+          "type": "image/svg+xml"
+        },
+        "iphone-17-pro-max/cosmic-orange.png": {
+          "blob": "133993dca9373c2f6a1b87d2cacb862c",
+          "name": "iphone-17-pro-max/cosmic-orange.png",
+          "size": 292025,
+          "type": "image/png"
+        },
+        "iphone-17-pro-max/cosmic-orange.svg": {
+          "blob": "cf16b8b00b0cdac290f5e4c35e69de71",
+          "name": "iphone-17-pro-max/cosmic-orange.svg",
+          "size": 62502,
+          "type": "image/svg+xml"
+        },
+        "iphone-17-pro-max/deep-blue.png": {
+          "blob": "af8036633eadfba26b1a3bee5e46772d",
+          "name": "iphone-17-pro-max/deep-blue.png",
+          "size": 286864,
+          "type": "image/png"
+        },
+        "iphone-17-pro-max/deep-blue.svg": {
+          "blob": "366c39f53f81ad7b50a1353a7a5e4b92",
+          "name": "iphone-17-pro-max/deep-blue.svg",
+          "size": 61572,
+          "type": "image/svg+xml"
+        },
+        "iphone-17-pro-max/silver.png": {
+          "blob": "cfed302a80bdc03148b9d393da26f924",
+          "name": "iphone-17-pro-max/silver.png",
+          "size": 251307,
+          "type": "image/png"
+        },
+        "iphone-17-pro-max/silver.svg": {
+          "blob": "2791e9074366f712b5375a0a58ad0d38",
+          "name": "iphone-17-pro-max/silver.svg",
+          "size": 61635,
+          "type": "image/svg+xml"
+        },
+        "iphone-17-pro/cosmic-orange.png": {
+          "blob": "c7e4b01eaeb1f6a784230320ddf8e273",
+          "name": "iphone-17-pro/cosmic-orange.png",
+          "size": 273917,
+          "type": "image/png"
+        },
+        "iphone-17-pro/cosmic-orange.svg": {
+          "blob": "2f6009cbe8713b365d63825469cf434e",
+          "name": "iphone-17-pro/cosmic-orange.svg",
+          "size": 63670,
+          "type": "image/svg+xml"
+        },
+        "iphone-17-pro/deep-blue.png": {
+          "blob": "8102632cf8fd7d9f63611cd0cdaeef27",
+          "name": "iphone-17-pro/deep-blue.png",
+          "size": 271626,
+          "type": "image/png"
+        },
+        "iphone-17-pro/deep-blue.svg": {
+          "blob": "1f5a7d6aa1d163b9bd16b08e72754c06",
+          "name": "iphone-17-pro/deep-blue.svg",
+          "size": 61828,
+          "type": "image/svg+xml"
+        },
+        "iphone-17-pro/silver.png": {
+          "blob": "68b11f328b8236ba1b41599f3d144934",
+          "name": "iphone-17-pro/silver.png",
+          "size": 233167,
+          "type": "image/png"
+        },
+        "iphone-17-pro/silver.svg": {
+          "blob": "91e3ef02170008d62e724e2194f8e718",
+          "name": "iphone-17-pro/silver.svg",
+          "size": 62669,
+          "type": "image/svg+xml"
+        },
+        "iphone-18-pro/black.png": {
+          "blob": "7cf1b06d731f6c13ed6b63245a8d9b1e",
+          "name": "iphone-18-pro/black.png",
+          "size": 242223,
+          "type": "image/png"
+        },
+        "iphone-18-pro/black.svg": {
+          "blob": "0784f6efceba0854c68169812ce6b64e",
+          "name": "iphone-18-pro/black.svg",
+          "size": 77569,
+          "type": "image/svg+xml"
+        },
+        "iphone-18-pro/silver.png": {
+          "blob": "eba1b7dd0935b060ca74234009a60c8c",
+          "name": "iphone-18-pro/silver.png",
+          "size": 243436,
+          "type": "image/png"
+        },
+        "iphone-18-pro/silver.svg": {
+          "blob": "567ef626042eef1733faeb7def51efe1",
+          "name": "iphone-18-pro/silver.svg",
+          "size": 76504,
+          "type": "image/svg+xml"
+        },
+        "iphone-air/cloud-white.png": {
+          "blob": "65612bec9d36280452dc5cd75f7ffde8",
+          "name": "iphone-air/cloud-white.png",
+          "size": 365531,
+          "type": "image/png"
+        },
+        "iphone-air/cloud-white.svg": {
+          "blob": "d18ef98397ec50ff53de810846e71fd1",
+          "name": "iphone-air/cloud-white.svg",
+          "size": 108714,
+          "type": "image/svg+xml"
+        },
+        "iphone-air/space-black.png": {
+          "blob": "96d70852b1df45ab6a49c4c56a07a10b",
+          "name": "iphone-air/space-black.png",
+          "size": 412576,
+          "type": "image/png"
+        },
+        "iphone-air/space-black.svg": {
+          "blob": "2c6cec2902ec4ee59f93e2df97f89170",
+          "name": "iphone-air/space-black.svg",
+          "size": 116313,
+          "type": "image/svg+xml"
+        },
+        "macbook-air-13/midnight.png": {
+          "blob": "8e3ef780a62cfdfc174775be89843f0c",
+          "name": "macbook-air-13/midnight.png",
+          "size": 462367,
+          "type": "image/png"
+        },
+        "macbook-air-13/silver.png": {
+          "blob": "061785c087881dff0c33ee129d0a0815",
+          "name": "macbook-air-13/silver.png",
+          "size": 438707,
+          "type": "image/png"
+        },
+        "macbook-pro-14/silver.png": {
+          "blob": "23a82456108d6bfe008b112b138829cd",
+          "name": "macbook-pro-14/silver.png",
+          "size": 781693,
+          "type": "image/png"
+        },
+        "macbook-pro-14/space-black.png": {
+          "blob": "57497daf5750cd9a8d7341ee198af625",
+          "name": "macbook-pro-14/space-black.png",
+          "size": 725496,
+          "type": "image/png"
+        },
+        "macbook-pro-16/silver.png": {
+          "blob": "957d2d569bedb6d50e6ac8b56ff21d5c",
+          "name": "macbook-pro-16/silver.png",
+          "size": 936464,
+          "type": "image/png"
+        },
+        "macbook-pro-16/space-black.png": {
+          "blob": "8713fdce6bb966402b7cfb94f9ab74ad",
+          "name": "macbook-pro-16/space-black.png",
+          "size": 895451,
+          "type": "image/png"
+        }
+      },
+      "name": "Devices",
+      "order": [
+        "ipad-pro-11/landscape-silver.png",
+        "ipad-pro-11/landscape-silver.svg",
+        "ipad-pro-11/landscape-space-black.png",
+        "ipad-pro-11/landscape-space-black.svg",
+        "ipad-pro-11/portrait-silver.png",
+        "ipad-pro-11/portrait-silver.svg",
+        "ipad-pro-11/portrait-space-black.png",
+        "ipad-pro-11/portrait-space-black.svg",
+        "ipad-pro-13/landscape-silver.png",
+        "ipad-pro-13/landscape-silver.svg",
+        "ipad-pro-13/landscape-space-black.png",
+        "ipad-pro-13/landscape-space-black.svg",
+        "ipad-pro-13/portrait-silver.png",
+        "ipad-pro-13/portrait-silver.svg",
+        "ipad-pro-13/portrait-space-black.png",
+        "ipad-pro-13/portrait-space-black.svg",
+        "iphone-17-pro-max/cosmic-orange.png",
+        "iphone-17-pro-max/cosmic-orange.svg",
+        "iphone-17-pro-max/deep-blue.png",
+        "iphone-17-pro-max/deep-blue.svg",
+        "iphone-17-pro-max/silver.png",
+        "iphone-17-pro-max/silver.svg",
+        "iphone-17-pro/cosmic-orange.png",
+        "iphone-17-pro/cosmic-orange.svg",
+        "iphone-17-pro/deep-blue.png",
+        "iphone-17-pro/deep-blue.svg",
+        "iphone-17-pro/silver.png",
+        "iphone-17-pro/silver.svg",
+        "iphone-18-pro/black.png",
+        "iphone-18-pro/black.svg",
+        "iphone-18-pro/silver.png",
+        "iphone-18-pro/silver.svg",
+        "iphone-air/cloud-white.png",
+        "iphone-air/cloud-white.svg",
+        "iphone-air/space-black.png",
+        "iphone-air/space-black.svg",
+        "macbook-air-13/midnight.png",
+        "macbook-air-13/silver.png",
+        "macbook-pro-14/silver.png",
+        "macbook-pro-14/space-black.png",
+        "macbook-pro-16/silver.png",
+        "macbook-pro-16/space-black.png"
+      ],
+      "tile": "m"
+    },
+    "Mockups3D": {
+      "name": "Mockups3D",
+      "tile": "l",
+      "order": [
+        "previews/mockup3d-phone.png",
+        "previews/mockup3d-hand.png",
+        "previews/mockup3d-laptop.png",
+        "previews/mockup3d-tablet.png"
+      ],
+      "files": {
+        "previews/mockup3d-phone.png": {
+          "name": "previews/mockup3d-phone.png",
+          "blob": "0395c17f4dc2d8f4c3fb7f90348771f7",
+          "size": 565800,
+          "type": "image/png"
+        },
+        "previews/mockup3d-hand.png": {
+          "name": "previews/mockup3d-hand.png",
+          "blob": "f2712b83abc17a0c06b8223c85bdabc7",
+          "size": 441178,
+          "type": "image/png"
+        },
+        "previews/mockup3d-laptop.png": {
+          "name": "previews/mockup3d-laptop.png",
+          "blob": "2fa5cd65bb40c1a3836d334a69846fe7",
+          "size": 182190,
+          "type": "image/png"
+        },
+        "previews/mockup3d-tablet.png": {
+          "name": "previews/mockup3d-tablet.png",
+          "blob": "2946f2b05a0e294bbc5602d157033966",
+          "size": 266039,
+          "type": "image/png"
+        }
+      }
+    },
+    "library": {
+      "files": {
+        "core.js": {
+          "blob": "74bee2d1be722b9d63dc4ba4dd505c9f",
+          "name": "core.js",
+          "size": 4680,
+          "type": "text/javascript"
+        },
+        "studio.css": {
+          "blob": "99b253c0905dfa3463724088312cf085",
+          "name": "studio.css",
+          "size": 15679,
+          "type": "text/css"
+        },
+        "terrain.js": {
+          "blob": "0f75291be9dbb0be863d4c7d2856f3fa",
+          "name": "terrain.js",
+          "size": 3216,
+          "type": "text/javascript"
+        },
+        "focus.css": {
+          "blob": "80629a8ee739c96d190c9f2b973f1dae",
+          "name": "focus.css",
+          "size": 13308,
+          "type": "text/css"
+        },
+        "catalog.css": {
+          "blob": "82350f48596116d0bba8789150f1ce0f",
+          "name": "catalog.css",
+          "size": 5162,
+          "type": "text/css"
+        },
+        "terrain.css": {
+          "blob": "a265e00fc191d627323cd071601b5798",
+          "name": "terrain.css",
+          "size": 3371,
+          "type": "text/css"
+        },
+        "catalog.js": {
+          "blob": "6aa0f8cf6a0d16f47644b1c781f251d5",
+          "name": "catalog.js",
+          "size": 10985,
+          "type": "text/javascript"
+        },
+        "testimonials.js": {
+          "blob": "61a68c4817b1bcb40b38af37e56c0876",
+          "name": "testimonials.js",
+          "size": 4516,
+          "type": "text/javascript"
+        },
+        "studio.js": {
+          "blob": "fc065abd53ea23d4ab4557c38781c375",
+          "name": "studio.js",
+          "size": 13024,
+          "type": "text/javascript"
+        },
+        "glass.js": {
+          "blob": "cb88996b96f68881f5a173084d7bf2b0",
+          "name": "glass.js",
+          "size": 8872,
+          "type": "text/javascript"
+        },
+        "glass.css": {
+          "blob": "68e8d48006c7c9f13b16710b8f4372fc",
+          "name": "glass.css",
+          "size": 12992,
+          "type": "text/css"
+        },
+        "focus.js": {
+          "blob": "2467db92923d46f369a701ba9d6fa866",
+          "name": "focus.js",
+          "size": 22108,
+          "type": "text/javascript"
+        },
+        "core.css": {
+          "blob": "663e8d6af9e5615a0368f649229567b1",
+          "name": "core.css",
+          "size": 1289,
+          "type": "text/css"
+        },
+        "testimonials.css": {
+          "blob": "6febc1b3f14a221e05ee4b9f0343bf9d",
+          "name": "testimonials.css",
+          "size": 5036,
+          "type": "text/css"
+        }
+      }
+    },
+    "theme": {
+      "files": {
+        "tokens.css": {
+          "blob": "27b1cd5e3a9a6f78981a043a0460e312",
+          "name": "tokens.css",
+          "size": 477,
+          "type": "text/css"
+        }
+      }
+    },
+    "Focus": {
+      "files": {
+        "source-icons.json": {
+          "blob": "8fdab577917c808220936ce72d1135c2",
+          "name": "source-icons.json",
+          "size": 242,
+          "type": "application/json"
+        },
+        "splash.webp": {
+          "blob": "2cf1e5c1d084740adf179889d85d5cbb",
+          "name": "splash.webp",
+          "size": 32486,
+          "type": "image/webp"
+        },
+        "README.md": {
+          "blob": "802f1fdda33782699984a7d97147b77f",
+          "name": "README.md",
+          "size": 1313,
+          "type": "text/markdown"
+        },
+        "productivity.webp": {
+          "blob": "97ad3dc4a9de2da5cff5ee45e31d203e",
+          "name": "productivity.webp",
+          "size": 65642,
+          "type": "image/webp"
+        }
+      }
+    },
+    "Terrain": {
+      "files": {
+        "g02-alpine-ridges-teal.webp": {
+          "blob": "ecc44efc8d27de042c7cd0c0ad41223c",
+          "name": "g02-alpine-ridges-teal.webp",
+          "size": 481376,
+          "type": "image/webp"
+        },
+        "g01-soft-dunes-forest.png": {
+          "blob": "015ee0f4134e3846f98e2b28b8dbac1f",
+          "name": "g01-soft-dunes-forest.png",
+          "size": 1605353,
+          "type": "image/png"
+        },
+        "g03-bowl-valley-olive.webp": {
+          "blob": "b9b41688c56df68e31bb4a0596e0ebf7",
+          "name": "g03-bowl-valley-olive.webp",
+          "size": 245116,
+          "type": "image/webp"
+        },
+        "g03-bowl-valley-olive.png": {
+          "blob": "1cdbc1484b3a880bcca0d6f2eb4f9c8c",
+          "name": "g03-bowl-valley-olive.png",
+          "size": 1970625,
+          "type": "image/png"
+        },
+        "g02-alpine-ridges-teal.png": {
+          "blob": "378b255c1f3a070b29645ce9ec1312cf",
+          "name": "g02-alpine-ridges-teal.png",
+          "size": 3376107,
+          "type": "image/png"
+        },
+        "README-source.md": {
+          "blob": "9f35e80cc5bf9c522ba4a0607719d159",
+          "name": "README-source.md",
+          "size": 1553,
+          "type": "text/markdown"
+        },
+        "g04-mesa-cliff-charcoal.webp": {
+          "blob": "00e4b39b61de8a09965d4b74ca3c540e",
+          "name": "g04-mesa-cliff-charcoal.webp",
+          "size": 304828,
+          "type": "image/webp"
+        },
+        "g04-mesa-cliff-charcoal.png": {
+          "blob": "2f48ba723e2dac5a85d206a6441c5a09",
+          "name": "g04-mesa-cliff-charcoal.png",
+          "size": 2843786,
+          "type": "image/png"
+        },
+        "manifest.json": {
+          "blob": "f8a0fa67d2bdb68952d6b5ea184d6562",
+          "name": "manifest.json",
+          "size": 1241,
+          "type": "application/json"
+        },
+        "g01-soft-dunes-forest.webp": {
+          "blob": "ef4ef6aee4b2521c410833a147c1f82d",
+          "name": "g01-soft-dunes-forest.webp",
+          "size": 211604,
+          "type": "image/webp"
+        }
+      }
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-10-28T16:06:42Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "README.md",
+    "sections": []
+  },
+  "groups": [
+    "Devices",
+    "Mockups3D",
+    "library",
+    "theme",
+    "Focus",
+    "Terrain"
+  ],
+  "lastChange": {
+    "by": "Стефания",
+    "at": "2026-10-28T18:24:16Z",
+    "via": "Codex",
+    "note": "Интегрированы 5 пакетов HorizonX: обновлены A05/A17, добавлены StudioCards, FocusScreens, GlassElements, TerrainScene; общий API, темы и каталог. Добавлены быстрый старт, AGENTS, семантический реестр и сквозной пример Focus в устройстве."
+  },
+  "layout": "files",
+  "libraries": [],
+  "namespace": "DeckCanon",
+  "sections": {},
+  "title": "Канон слайдов"
+}

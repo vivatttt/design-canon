@@ -1,0 +1,359 @@
+{
+ "about": "Геометрия рамок устройств: кадр, прямоугольник экрана (px и % от кадра), радиус скругления экрана как доля ширины экрана, вырезы (Dynamic Island, notch) в координатах экрана. Скриншот кладётся под рамку по прямоугольнику screen; радиус = radiusOfScreenWidth × ширина экрана. У ноутбуков нижние углы экрана прямые (radiusBottom = 0).",
+ "layering": "screenshot below, frame above",
+ "files": "<device>/<color>.<ext>; для iPad — <device>/<orientation>-<color>.<ext>",
+ "devices": {
+  "iphone-17-pro": {
+   "name": "iPhone 17 Pro",
+   "kind": "phone",
+   "frame": {
+    "w": 1406,
+    "h": 2822
+   },
+   "screen": {
+    "x": 100,
+    "y": 100,
+    "w": 1206,
+    "h": 2622
+   },
+   "radiusOfScreenWidth": 0.14,
+   "cutout": {
+    "type": "dynamic-island",
+    "x": 414,
+    "y": 40,
+    "w": 378,
+    "h": 110
+   },
+   "colors": [
+    "silver",
+    "deep-blue",
+    "cosmic-orange"
+   ],
+   "formats": [
+    "svg",
+    "png"
+   ],
+   "screenPercent": {
+    "left": 7.112,
+    "top": 3.544,
+    "width": 85.775,
+    "height": 92.913
+   }
+  },
+  "iphone-17-pro-max": {
+   "name": "iPhone 17 Pro Max",
+   "kind": "phone",
+   "frame": {
+    "w": 1520,
+    "h": 3068
+   },
+   "screen": {
+    "x": 100,
+    "y": 100,
+    "w": 1320,
+    "h": 2868
+   },
+   "radiusOfScreenWidth": 0.13,
+   "cutout": {
+    "type": "dynamic-island"
+   },
+   "colors": [
+    "silver",
+    "deep-blue",
+    "cosmic-orange"
+   ],
+   "formats": [
+    "svg",
+    "png"
+   ],
+   "screenPercent": {
+    "left": 6.579,
+    "top": 3.259,
+    "width": 86.842,
+    "height": 93.481
+   }
+  },
+  "iphone-air": {
+   "name": "iPhone Air",
+   "kind": "phone",
+   "frame": {
+    "w": 1490,
+    "h": 2996
+   },
+   "screen": {
+    "x": 100,
+    "y": 100,
+    "w": 1290,
+    "h": 2796
+   },
+   "radiusOfScreenWidth": 0.13,
+   "cutout": {
+    "type": "dynamic-island"
+   },
+   "colors": [
+    "space-black",
+    "cloud-white"
+   ],
+   "formats": [
+    "svg",
+    "png"
+   ],
+   "screenPercent": {
+    "left": 6.711,
+    "top": 3.338,
+    "width": 86.577,
+    "height": 93.324
+   }
+  },
+  "iphone-18-pro": {
+   "name": "iPhone 18 Pro",
+   "kind": "phone",
+   "frame": {
+    "w": 1406,
+    "h": 2822
+   },
+   "screen": {
+    "x": 100,
+    "y": 100,
+    "w": 1206,
+    "h": 2622
+   },
+   "radiusOfScreenWidth": 0.14,
+   "cutout": {
+    "type": "dynamic-island",
+    "x": 414,
+    "y": 40,
+    "w": 378,
+    "h": 110
+   },
+   "colors": [
+    "silver",
+    "black"
+   ],
+   "formats": [
+    "svg",
+    "png"
+   ],
+   "screenPercent": {
+    "left": 7.112,
+    "top": 3.544,
+    "width": 85.775,
+    "height": 92.913
+   }
+  },
+  "ipad-pro-11": {
+   "name": "iPad Pro 11\" (M4/M5)",
+   "kind": "tablet",
+   "orientations": {
+    "landscape": {
+     "frame": {
+      "w": 2620,
+      "h": 1868
+     },
+     "screen": {
+      "x": 100,
+      "y": 100,
+      "w": 2420,
+      "h": 1668
+     },
+     "screenPercent": {
+      "left": 3.817,
+      "top": 5.353,
+      "width": 92.366,
+      "height": 89.293
+     }
+    },
+    "portrait": {
+     "frame": {
+      "w": 1868,
+      "h": 2620
+     },
+     "screen": {
+      "x": 99,
+      "y": 100,
+      "w": 1668,
+      "h": 2420
+     },
+     "screenPercent": {
+      "left": 5.3,
+      "top": 3.817,
+      "width": 89.293,
+      "height": 92.366
+     }
+    }
+   },
+   "radiusOfScreenWidth": 0.02,
+   "cutout": null,
+   "colors": [
+    "silver",
+    "space-black"
+   ],
+   "formats": [
+    "svg",
+    "png"
+   ],
+   "fileNames": "<orientation>-<color>.<ext>"
+  },
+  "ipad-pro-13": {
+   "name": "iPad Pro 13\" (M4/M5)",
+   "kind": "tablet",
+   "orientations": {
+    "landscape": {
+     "frame": {
+      "w": 2952,
+      "h": 2264
+     },
+     "screen": {
+      "x": 100,
+      "y": 100,
+      "w": 2752,
+      "h": 2064
+     },
+     "screenPercent": {
+      "left": 3.388,
+      "top": 4.417,
+      "width": 93.225,
+      "height": 91.166
+     }
+    },
+    "portrait": {
+     "frame": {
+      "w": 2264,
+      "h": 2952
+     },
+     "screen": {
+      "x": 100,
+      "y": 100,
+      "w": 2064,
+      "h": 2752
+     },
+     "screenPercent": {
+      "left": 4.417,
+      "top": 3.388,
+      "width": 91.166,
+      "height": 93.225
+     }
+    }
+   },
+   "radiusOfScreenWidth": 0.02,
+   "cutout": null,
+   "colors": [
+    "silver",
+    "space-black"
+   ],
+   "formats": [
+    "svg",
+    "png"
+   ],
+   "fileNames": "<orientation>-<color>.<ext>"
+  },
+  "macbook-pro-14": {
+   "name": "MacBook Pro 14\"",
+   "kind": "laptop",
+   "frame": {
+    "w": 3824,
+    "h": 2564
+   },
+   "screen": {
+    "x": 400,
+    "y": 300,
+    "w": 3024,
+    "h": 1964
+   },
+   "radiusOfScreenWidth": 0.008,
+   "radiusBottom": 0,
+   "cutout": {
+    "type": "notch",
+    "x": 1320,
+    "y": 0,
+    "w": 384,
+    "h": 64
+   },
+   "colors": [
+    "silver",
+    "space-black"
+   ],
+   "formats": [
+    "png"
+   ],
+   "screenPercent": {
+    "left": 10.46,
+    "top": 11.7,
+    "width": 79.079,
+    "height": 76.599
+   }
+  },
+  "macbook-pro-16": {
+   "name": "MacBook Pro 16\"",
+   "kind": "laptop",
+   "frame": {
+    "w": 4256,
+    "h": 2834
+   },
+   "screen": {
+    "x": 400,
+    "y": 300,
+    "w": 3456,
+    "h": 2234
+   },
+   "radiusOfScreenWidth": 0.008,
+   "radiusBottom": 0,
+   "cutout": {
+    "type": "notch",
+    "x": 1534,
+    "y": 0,
+    "w": 388,
+    "h": 64
+   },
+   "colors": [
+    "silver",
+    "space-black"
+   ],
+   "formats": [
+    "png"
+   ],
+   "screenPercent": {
+    "left": 9.398,
+    "top": 10.586,
+    "width": 81.203,
+    "height": 78.829
+   }
+  },
+  "macbook-air-13": {
+   "name": "MacBook Air 13\"",
+   "kind": "laptop",
+   "frame": {
+    "w": 3260,
+    "h": 2164
+   },
+   "screen": {
+    "x": 350,
+    "y": 250,
+    "w": 2560,
+    "h": 1664
+   },
+   "radiusOfScreenWidth": 0.008,
+   "radiusBottom": 0,
+   "cutout": {
+    "type": "notch",
+    "x": 1115,
+    "y": 0,
+    "w": 331,
+    "h": 57
+   },
+   "colors": [
+    "silver",
+    "midnight"
+   ],
+   "formats": [
+    "png"
+   ],
+   "screenPercent": {
+    "left": 10.736,
+    "top": 11.553,
+    "width": 78.528,
+    "height": 76.895
+   }
+  }
+ }
+}

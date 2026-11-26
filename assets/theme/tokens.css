@@ -1,0 +1,15 @@
+/* Role defaults, not a fixed brand. Override on each .deck-root or an ancestor. */
+:root {
+  --deck-scene: #f3f3f1;
+  --deck-ink: #1b1b19;
+  --deck-muted: #63655f;
+  --deck-accent: #30352b;
+  --deck-on-accent: #ffffff;
+  --deck-surface: #ffffff;
+  --deck-line: #d8dbd3;
+  --deck-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --deck-display-font: var(--deck-font);
+  --deck-radius: 24px;
+  --deck-on-image: #ffffff;
+  --deck-image-muted: #d6ddd7;
+}

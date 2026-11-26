@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "errors": [],
+  "checks": {
+    "transaction": {
+      "preserved": true,
+      "message": "items должен быть массивом объектов с полями name, role и quote. Предыдущий пример сохранён."
+    },
+    "focus": {
+      "checked": "false",
+      "editor": false,
+      "code": true,
+      "feedback": "Событие компонента: focus-action · notifications-toggle"
+    },
+    "focusDraftVariant": "Имя сохранено",
+    "focusDraftFamily": "Имя сохранено",
+    "studioDraftVariant": {
+      "title": "Сохранённый KPI",
+      "value": "73"
+    },
+    "studioDraftFamily": {
+      "variant": "progress",
+      "value": "73"
+    },
+    "pagination": {
+      "selected": 4,
+      "code": true,
+      "feedback": "Событие компонента: page"
+    },
+    "glass": {
+      "toggle": false,
+      "segment": 2,
+      "text": "Проверка сохранения",
+      "code": true,
+      "submitFeedback": "Событие компонента: submit"
+    },
+    "download": {
+      "toggle": false,
+      "segment": 2,
+      "text": "Проверка сохранения"
+    },
+    "accent": {
+      "onAccent": "#172012",
+      "contrast": "Чернила / сцена: 15.5:1 · На акценте / акцент: 4.2:1. Проверяйте также текст на конкретной поверхности."
+    },
+    "mobile": {
+      "mode": "component",
+      "width": 390,
+      "scroll": 390
+    }
+  }
+}
